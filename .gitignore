@@ -1,0 +1,20 @@
+# Model weights + built/downloaded tools (fetched by setup.sh)
+models/
+*.gguf
+tools/
+
+__pycache__/
+*.pyc
+
+# Bulk run logs; small result JSONs + UI screenshot stay in repo
+results/*.log
+results/results.json
+results/ui-result-*.png
+
+# Demo video is published separately, keep repo light
+demo/*.mp4
+
+.DS_Store
+
+demo/frames/
+demo/frames-check/

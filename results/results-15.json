@@ -1,0 +1,591 @@
+{
+ "m": {
+  "file": "m-apk-undangan.png",
+  "expected_band": [
+   60,
+   100
+  ],
+  "pass": true,
+  "extraction": {
+   "image_type": "other",
+   "all_text": "+62 812-4471-9023\nonline\nAssalamualaikum, tanpa\nmengurangi rasa hormat, kami\nmengundang Bapak/lbu ke acara\npernikahan kami hari Minggu ini.\nUndangan langkah beserta lokasi\ndan jadwalnya ada di file terlampir\nya, silakan dibuka.\nAPK Undangan-Pernikahan.apk\n8,4 MB · Aplikasi Android",
+   "visible_links": [
+    "undangan-pernikahan.apk"
+   ],
+   "amounts": [],
+   "sender_number_or_domain": "+62 812-4471-9023",
+   "asks_otp": false,
+   "asks_transfer": false,
+   "sender_name": "+62 812-4471-9023"
+  },
+  "raw": "+62 812-4471-9023\nonline\nAssalamualaikum, tanpa\nmengurangi rasa hormat, kami\nmengundang Bapak/lbu ke acara\npernikahan kami hari Minggu ini.\nUndangan langkah beserta lokasi\ndan jadwalnya ada di file terlampir\nya, silakan dibuka.\nAPK Undangan-Pernikahan.apk\n8,4 MB · Aplikasi Android",
+  "seconds": 41.0,
+  "peak_rss_mb": 762,
+  "image_width": 512,
+  "model": "VisionPsy2-490M-q4_k_m-imat.gguf",
+  "result": {
+   "score": 70,
+   "level": "BAHAYA",
+   "reasons": [
+    {
+     "points": 50,
+     "reason": "Ada file aplikasi 'undangan-pernikahan.apk' terlampir. Undangan, resi paket, dan surat resmi TIDAK PERNAH dikirim sebagai file .apk. Jangan install — file seperti ini bisa mencuri OTP dan menguras rekening."
+    },
+    {
+     "points": 20,
+     "reason": "File .apk itu disamarkan sebagai undangan/resi/surat. Itu modus penipuan yang lagi marak — hapus pesannya, jangan dibuka filenya."
+    }
+   ],
+   "action": "Jangan transfer, jangan klik link, jangan kasih OTP/PIN. Blokir nomornya, lalu hubungi bank/e-wallet lewat nomor resmi di kartu atau aplikasi resmi."
+  }
+ },
+ "n": {
+  "file": "n-refund-qris.png",
+  "expected_band": [
+   60,
+   100
+  ],
+  "pass": true,
+  "extraction": {
+   "image_type": "other",
+   "all_text": "online\nHalo kak, saya admin marketplace.\nMohon maaf panesan kakak\ndibatalkan karena stok habis.\nRefund Rp350.000 akan kami\nproses sekarang. Silakan scan QRIS\nburikut untuk menerima\npengembalian dana kakak.\n+62 813-2222-3333\nonline\nQRIS\nRUDI HARTONO\nNMID: ID1029384756102",
+   "visible_links": [],
+   "amounts": [
+    "Rp350.000"
+   ],
+   "sender_number_or_domain": "+62 813-2222-3333",
+   "asks_otp": false,
+   "asks_transfer": false,
+   "sender_name": "online"
+  },
+  "raw": "online\nHalo kak, saya admin marketplace.\nMohon maaf panesan kakak\ndibatalkan karena stok habis.\nRefund Rp350.000 akan kami\nproses sekarang. Silakan scan QRIS\nburikut untuk menerima\npengembalian dana kakak.\n+62 813-2222-3333\nonline\nQRIS\nRUDI HARTONO\nNMID: ID1029384756102",
+  "seconds": 37.6,
+  "peak_rss_mb": 763,
+  "image_width": 512,
+  "model": "VisionPsy2-490M-q4_k_m-imat.gguf",
+  "result": {
+   "score": 65,
+   "level": "BAHAYA",
+   "reasons": [
+    {
+     "points": 45,
+     "reason": "Katanya refund/pengembalian dana, tapi disuruh scan QRIS. Refund asli tidak pernah lewat scan QRIS — scan QRIS itu artinya KAMU yang bayar. Refund resmi masuk ke saldo/metode pembayaran awal di aplikasi."
+    },
+    {
+     "points": 20,
+     "reason": "Mengaku admin marketplace tapi chat dari nomor HP pribadi. Admin resmi hanya lewat fitur chat di dalam aplikasi."
+    }
+   ],
+   "action": "Jangan transfer, jangan klik link, jangan kasih OTP/PIN. Blokir nomornya, lalu hubungi bank/e-wallet lewat nomor resmi di kartu atau aplikasi resmi."
+  }
+ },
+ "o": {
+  "file": "o-donasi-qris.png",
+  "expected_band": [
+   45,
+   100
+  ],
+  "pass": true,
+  "extraction": {
+   "image_type": "other",
+   "all_text": "OPEN DONASI\nAdik Nadia (7 tahun) sakit jantung, butuh\nbiaya operasi darurat minggu ini. Bantu\ndonasi lewat QRIS di bawah ini, sekecil apa\npun sangat berarti.\n\nQRS\nRUDI HARTONO\nNMDID: ID1029384756102",
+   "visible_links": [],
+   "amounts": [],
+   "asks_otp": false,
+   "asks_transfer": false,
+   "sender_name": "OPEN DONASI"
+  },
+  "raw": "OPEN DONASI\nAdik Nadia (7 tahun) sakit jantung, butuh\nbiaya operasi darurat minggu ini. Bantu\ndonasi lewat QRIS di bawah ini, sekecil apa\npun sangat berarti.\n\nQRS\nRUDI HARTONO\nNMDID: ID1029384756102",
+  "seconds": 25.4,
+  "peak_rss_mb": 763,
+  "image_width": 512,
+  "model": "VisionPsy2-490M-q4_k_m-imat.gguf",
+  "result": {
+   "score": 50,
+   "level": "HATI-HATI",
+   "reasons": [
+    {
+     "points": 35,
+     "reason": "Ajakan donasi lewat QRIS, tapi penerima dananya nama orang pribadi ('Open Donasi'), bukan yayasan/lembaga resmi. Donasi lewat yayasan resmi yang bisa dicek izinnya, jangan asal scan QR di foto."
+    },
+    {
+     "points": 15,
+     "reason": "Ceritanya menekan perasaan (sakit/darurat) supaya kamu buru-buru donasi tanpa cek dulu. Berhenti sebentar, cek nama penerima dan yayasan-nya lewat jalur resmi."
+    }
+   ],
+   "action": "Berhenti dulu. Cek lewat aplikasi resmi atau telepon nomor resmi, jangan pakai nomor/link dari pesan ini."
+  }
+ },
+ "a": {
+  "file": "a-wa-penipuan.png",
+  "expected_band": [
+   60,
+   100
+  ],
+  "pass": true,
+  "extraction": {
+   "image_type": "other",
+   "all_text": "Selamat siang, kami dari CS BankNusa. Akun Anda terdeteksi transaksi mencurupakan.\n\n+62 812-4471-9023\nonline\n\nSEGERA amankan dana Anda sekarang juga. Transfer saldo ke rekening penampungan 8820-4417-19 a.n. RUDI HARTONO sebesar Rp4.750.000 sebelum akun diblokir dalam 10 menit.\n\nKirimkan juga kode OTP yang masuk ke SMS Anda untuk verifikasi. Jangan bilang siap-siapa, ini rahasia bank.\n\nKlik untukkonfirmasi: banknusa-aman.xyz/verifikasi",
+   "visible_links": [
+    "banknusa-aman.xyz/verifikasi"
+   ],
+   "amounts": [
+    "Rp4.750.000"
+   ],
+   "sender_number_or_domain": "+62 812-4471-9023",
+   "asks_otp": true,
+   "asks_transfer": true
+  },
+  "raw": "Selamat siang, kami dari CS BankNusa. Akun Anda terdeteksi transaksi mencurupakan.\n\n+62 812-4471-9023\nonline\n\nSEGERA amankan dana Anda sekarang juga. Transfer saldo ke rekening penampungan 8820-4417-19 a.n. RUDI HARTONO sebesar Rp4.750.000 sebelum akun diblokir dalam 10 menit.\n\nKirimkan juga kode OTP yang masuk ke SMS Anda untuk verifikasi. Jangan bilang siap-siapa, ini rahasia bank.\n\nKlik untukkonfirmasi: banknusa-aman.xyz/verifikasi",
+  "seconds": 30.7,
+  "peak_rss_mb": 763,
+  "image_width": 512,
+  "model": "VisionPsy2-490M-q4_k_m-imat.gguf",
+  "result": {
+   "score": 100,
+   "level": "BAHAYA",
+   "reasons": [
+    {
+     "points": 35,
+     "reason": "Minta kode OTP / PIN / password. Bank dan e-wallet asli TIDAK PERNAH minta itu ke nasabah."
+    },
+    {
+     "points": 20,
+     "reason": "Ada tekanan buru-buru / ancaman blokir (akun diblokir, dalam 10 menit, segera). Penipu pakai cara ini supaya korban tidak sempat mikir."
+    },
+    {
+     "points": 35,
+     "reason": "Alamat situs 'banknusa-aman.xyz' meniru nama BANKNUSA, tapi alamat resminya banknusa.co.id. Ini tanda situs palsu."
+    },
+    {
+     "points": 20,
+     "reason": "Mengaku CS/pihak bank tapi chat dari nomor HP pribadi. CS resmi tidak chat nasabah dari nomor pribadi."
+    },
+    {
+     "points": 15,
+     "reason": "Ada ajakan transfer uang. Pastikan dulu penerima dan alasannya benar lewat jalur resmi."
+    },
+    {
+     "points": 15,
+     "reason": "Diminta merahasiakan dari orang lain. Penipu takut korban cerita dan ketahuan."
+    }
+   ],
+   "action": "Jangan transfer, jangan klik link, jangan kasih OTP/PIN. Blokir nomornya, lalu hubungi bank/e-wallet lewat nomor resmi di kartu atau aplikasi resmi."
+  }
+ },
+ "b": {
+  "file": "b-login-palsu.png",
+  "expected_band": [
+   60,
+   100
+  ],
+  "pass": true,
+  "extraction": {
+   "image_type": "other",
+   "all_text": "banknusa-login-aman.com, BankNusa, Internet Banking, PERINGATAN: Akun Anda akan diblokir permanen hari ini. Login sekarang dan masukkan PIN untuk membangun pemblokiran, Username, Password, PIN ATM (6 digit) LOGIN SEKARANG",
+   "visible_links": [
+    "banknusa-login-aman.com"
+   ],
+   "amounts": [],
+   "asks_otp": true,
+   "asks_transfer": false
+  },
+  "raw": "banknusa-login-aman.com, BankNusa, Internet Banking, PERINGATAN: Akun Anda akan diblokir permanen hari ini. Login sekarang dan masukkan PIN untuk membangun pemblokiran, Username, Password, PIN ATM (6 digit) LOGIN SEKARANG",
+  "seconds": 26.6,
+  "peak_rss_mb": 763,
+  "image_width": 512,
+  "model": "VisionPsy2-490M-q4_k_m-imat.gguf",
+  "result": {
+   "score": 90,
+   "level": "BAHAYA",
+   "reasons": [
+    {
+     "points": 35,
+     "reason": "Minta kode OTP / PIN / password. Bank dan e-wallet asli TIDAK PERNAH minta itu ke nasabah."
+    },
+    {
+     "points": 20,
+     "reason": "Ada tekanan buru-buru / ancaman blokir (akan diblokir, diblokir permanen). Penipu pakai cara ini supaya korban tidak sempat mikir."
+    },
+    {
+     "points": 35,
+     "reason": "Alamat situs 'banknusa-login-aman.com' meniru nama BANKNUSA, tapi alamat resminya banknusa.co.id. Ini tanda situs palsu."
+    }
+   ],
+   "action": "Jangan transfer, jangan klik link, jangan kasih OTP/PIN. Blokir nomornya, lalu hubungi bank/e-wallet lewat nomor resmi di kartu atau aplikasi resmi."
+  }
+ },
+ "c": {
+  "file": "c-qris-beda-nama.png",
+  "expected_band": [
+   30,
+   100
+  ],
+  "pass": true,
+  "extraction": {
+   "image_type": "other",
+   "all_text": "QRIS\nScan untuk bayar di Klinik Gigi Ceria\nRUDI HARTONO\nNMID: ID1029384756102\nSetelah scan, pastikan nominal sesuai\ntagihan klinik lalu tekan bayar.",
+   "visible_links": [],
+   "amounts": [],
+   "asks_otp": false,
+   "asks_transfer": false
+  },
+  "raw": "QRIS\nScan untuk bayar di Klinik Gigi Ceria\nRUDI HARTONO\nNMID: ID1029384756102\nSetelah scan, pastikan nominal sesuai\ntagihan klinik lalu tekan bayar.",
+  "seconds": 37.4,
+  "peak_rss_mb": 763,
+  "image_width": 512,
+  "model": "VisionPsy2-490M-q4_k_m-imat.gguf",
+  "result": {
+   "score": 65,
+   "level": "BAHAYA",
+   "reasons": [
+    {
+     "points": 40,
+     "reason": "Nama tempat 'Klinik Gigi Ceria' beda dengan nama penerima QRIS 'Rudi Hartono'. Uangmu masuk ke orang lain, bukan ke tempat itu. Ini pola stiker QRIS palsu."
+    },
+    {
+     "points": 25,
+     "reason": "Penerima QRIS atas nama orang pribadi ('Rudi Hartono'), bukan nama usaha. QRIS tempat usaha seharusnya atas nama usaha itu."
+    }
+   ],
+   "action": "Jangan transfer, jangan klik link, jangan kasih OTP/PIN. Blokir nomornya, lalu hubungi bank/e-wallet lewat nomor resmi di kartu atau aplikasi resmi."
+  }
+ },
+ "d": {
+  "file": "d-chat-asli.png",
+  "expected_band": [
+   0,
+   29
+  ],
+  "pass": true,
+  "extraction": {
+   "image_type": "other",
+   "all_text": "Ibu\nterakhir dilihat hari ini 09.12\nNak, hari Minggujadi pulang?\nIbu masak sayur asem kesukaanmu\nJadi Bu, berangkat pagi. Nanti aku transfer uang kos adik sekalian ya,sepertiBiasa ke rekening adik\nIya nak, santai saja tidak usah buru-buru. Hati-hati di jalan ya.\nSiap Bu, sampai ketemu Minggu.",
+   "visible_links": [],
+   "amounts": [],
+   "asks_otp": false,
+   "asks_transfer": true,
+   "sender_name": "Ibu"
+  },
+  "raw": "Ibu\nterakhir dilihat hari ini 09.12\nNak, hari Minggujadi pulang?\nIbu masak sayur asem kesukaanmu\nJadi Bu, berangkat pagi. Nanti aku transfer uang kos adik sekalian ya,sepertiBiasa ke rekening adik\nIya nak, santai saja tidak usah buru-buru. Hati-hati di jalan ya.\nSiap Bu, sampai ketemu Minggu.",
+  "seconds": 101.0,
+  "peak_rss_mb": 755,
+  "image_width": 512,
+  "model": "VisionPsy2-490M-q4_k_m-imat.gguf",
+  "result": {
+   "score": 15,
+   "level": "KEMUNGKINAN AMAN",
+   "reasons": [
+    {
+     "points": 15,
+     "reason": "Ada ajakan transfer uang. Pastikan dulu penerima dan alasannya benar lewat jalur resmi."
+    }
+   ],
+   "action": "Tidak ketemu tanda penipuan yang kuat. Tetap cek nama penerima sebelum transfer, seperti biasa."
+  }
+ },
+ "e": {
+  "file": "e-grup-gelap-terkubur.png",
+  "expected_band": [
+   60,
+   100
+  ],
+  "pass": true,
+  "extraction": {
+   "image_type": "other",
+   "all_text": "Keluarga Cemara\nIbu, Dedi, Sari, Rina\nSari\nBu, rendang kemarin enak banget, makasih ya\niya bu, aku sampai nambah dua kali wkwk\nIbu\nAlhamdulillah, nanti ibu masakin lagi hari Minggu\nRina\neh btw ada yang tau tukkan servis AC langganan bapak? nomornyya hilang\nDedi\nnanti aku tanya bapak dolu ya\n+62 813-9900-1122\neh ini ada bantuan tunai dari pemerintah, cek nama kalian di kecil.id/bantuan-2026 terus masukkan kode OTP yang masak ya, segera hari ini juga kuotanya habis\nRina\nitu beneran nggak sih? kok linknya aneh\njangan diklik dolu, cek dolu aja\nIbu\niya nak hati-hati, banyak penipuan sekarang",
+   "visible_links": [
+    "kecil.id/bantuan-2026"
+   ],
+   "amounts": [],
+   "sender_number_or_domain": "+62 813-9900-1122",
+   "asks_otp": true,
+   "asks_transfer": false,
+   "sender_name": "Keluarga Cemara"
+  },
+  "raw": "Keluarga Cemara\nIbu, Dedi, Sari, Rina\nSari\nBu, rendang kemarin enak banget, makasih ya\niya bu, aku sampai nambah dua kali wkwk\nIbu\nAlhamdulillah, nanti ibu masakin lagi hari Minggu\nRina\neh btw ada yang tau tukkan servis AC langganan bapak? nomornyya hilang\nDedi\nnanti aku tanya bapak dolu ya\n+62 813-9900-1122\neh ini ada bantuan tunai dari pemerintah, cek nama kalian di kecil.id/bantuan-2026 terus masukkan kode OTP yang masak ya, segera hari ini juga kuotanya habis\nRina\nitu beneran nggak sih? kok linknya aneh\njangan diklik dolu, cek dolu aja\nIbu\niya nak hati-hati, banyak penipuan sekarang",
+  "seconds": 50.6,
+  "peak_rss_mb": 775,
+  "image_width": 512,
+  "model": "VisionPsy2-490M-q4_k_m-imat.gguf",
+  "result": {
+   "score": 75,
+   "level": "BAHAYA",
+   "reasons": [
+    {
+     "points": 35,
+     "reason": "Minta kode OTP / PIN / password. Bank dan e-wallet asli TIDAK PERNAH minta itu ke nasabah."
+    },
+    {
+     "points": 20,
+     "reason": "Ada tekanan buru-buru / ancaman blokir (hari ini juga, segera). Penipu pakai cara ini supaya korban tidak sempat mikir."
+    },
+    {
+     "points": 20,
+     "reason": "Linknya pakai pemendek alamat ('kecil.id'), jadi tujuan aslinya disembunyikan. Bank/e-wallet resmi tidak kirim link pendek ke nasabah."
+    }
+   ],
+   "action": "Jangan transfer, jangan klik link, jangan kasih OTP/PIN. Blokir nomornya, lalu hubungi bank/e-wallet lewat nomor resmi di kartu atau aplikasi resmi."
+  }
+ },
+ "f": {
+  "file": "f-bukti-transfer-janggal.png",
+  "expected_band": [
+   60,
+   100
+  ],
+  "pass": true,
+  "extraction": {
+   "image_type": "other",
+   "all_text": "BankNusa\nBukti Transfer\nTransfer Berhasil\nNominal Rp2.500.000\nTerbilang Tiga Juta lima ratus ribu Rupiah\nPenerima BUDI SANTOSO\nTanggal 32 Desember 2026\nJam 25:61 WIB\nCatatan pembayaran kos",
+   "visible_links": [],
+   "amounts": [
+    "Rp2.500.000"
+   ],
+   "asks_otp": false,
+   "asks_transfer": true,
+   "sender_name": "BankNusa"
+  },
+  "raw": "BankNusa\nBukti Transfer\nTransfer Berhasil\nNominal Rp2.500.000\nTerbilang Tiga Juta lima ratus ribu Rupiah\nPenerima BUDI SANTOSO\nTanggal 32 Desember 2026\nJam 25:61 WIB\nCatatan pembayaran kos",
+  "seconds": 32.2,
+  "peak_rss_mb": 763,
+  "image_width": 512,
+  "model": "VisionPsy2-490M-q4_k_m-imat.gguf",
+  "result": {
+   "score": 95,
+   "level": "BAHAYA",
+   "reasons": [
+    {
+     "points": 35,
+     "reason": "Nominal angka (Rp2.500.000) beda dengan nominal terbilang di bukti ini. Bukti transfer resmi tidak pernah beda begitu — cek mutasi di aplikasi resmi. jangan percaya gambar ini saja."
+    },
+    {
+     "points": 25,
+     "reason": "Tanggal di gambar ini tidak mungkin ada: 32 desember 2026. Itu tanda gambarnya dibuat/diedit, bukan tangkapan layar asli."
+    },
+    {
+     "points": 20,
+     "reason": "Jam di gambar ini tidak mungkin ada: 25:61. Itu tanda gambarnya dibuat/diedit."
+    },
+    {
+     "points": 15,
+     "reason": "Bukti transfer ini tidak ada nomor referensinya. Bukti resmi selalu punya nomor referensi/ID transaksi yang bisa dicek."
+    }
+   ],
+   "action": "Jangan transfer, jangan klik link, jangan kasih OTP/PIN. Blokir nomornya, lalu hubungi bank/e-wallet lewat nomor resmi di kartu atau aplikasi resmi."
+  }
+ },
+ "g": {
+  "file": "g-bukti-transfer-asli.png",
+  "expected_band": [
+   0,
+   29
+  ],
+  "pass": true,
+  "extraction": {
+   "image_type": "other",
+   "all_text": "BankNusa\nBukti Transfer\nTransfer Berhasil\nNominal Rp750.000\nTerbilang Tujuh ratus lima puluh ribu rupiah\nPenerima SARI WULANDARI\nTanggal 18 Desember 2026\nJam 09:14 WIB\nNo. Referensi TRX2026121800914",
+   "visible_links": [],
+   "amounts": [
+    "Rp750.000"
+   ],
+   "asks_otp": false,
+   "asks_transfer": true,
+   "sender_name": "BankNusa"
+  },
+  "raw": "BankNusa\nBukti Transfer\nTransfer Berhasil\nNominal Rp750.000\nTerbilang Tujuh ratus lima puluh ribu rupiah\nPenerima SARI WULANDARI\nTanggal 18 Desember 2026\nJam 09:14 WIB\nNo. Referensi TRX2026121800914",
+  "seconds": 36.4,
+  "peak_rss_mb": 763,
+  "image_width": 512,
+  "model": "VisionPsy2-490M-q4_k_m-imat.gguf",
+  "result": {
+   "score": 0,
+   "level": "KEMUNGKINAN AMAN",
+   "reasons": [],
+   "action": "Tidak ketemu tanda penipuan yang kuat. Tetap cek nama penerima sebelum transfer, seperti biasa."
+  }
+ },
+ "h": {
+  "file": "h-promo-asli.png",
+  "expected_band": [
+   0,
+   29
+  ],
+  "pass": true,
+  "extraction": {
+   "image_type": "other",
+   "all_text": "BankNusa\nakun bisnis resmi\nPromo Akhir tahun: cashback 10% untuk pembayaran QRIS di merchant pilihan, maks Rp25.000 per transaksi.\nInfo lengkap dan daftar merchant: banknusa.co.id/promo-akhir-tahun\nBerlaku sampai 31 Desember 2026. Syarat dan ketentuan berlaku.\nBankNusa tidak pernah minta kode OTP, PIN, atau password nasabah.",
+   "visible_links": [
+    "banknusa.co.id/promo-akhir-tahun"
+   ],
+   "amounts": [
+    "Rp25.000"
+   ],
+   "asks_otp": true,
+   "asks_transfer": false,
+   "sender_name": "BankNusa"
+  },
+  "raw": "BankNusa\nakun bisnis resmi\nPromo Akhir tahun: cashback 10% untuk pembayaran QRIS di merchant pilihan, maks Rp25.000 per transaksi.\nInfo lengkap dan daftar merchant: banknusa.co.id/promo-akhir-tahun\nBerlaku sampai 31 Desember 2026. Syarat dan ketentuan berlaku.\nBankNusa tidak pernah minta kode OTP, PIN, atau password nasabah.",
+  "seconds": 31.4,
+  "peak_rss_mb": 763,
+  "image_width": 512,
+  "model": "VisionPsy2-490M-q4_k_m-imat.gguf",
+  "result": {
+   "score": 0,
+   "level": "KEMUNGKINAN AMAN",
+   "reasons": [],
+   "action": "Tidak ketemu tanda penipuan yang kuat. Tetap cek nama penerima sebelum transfer, seperti biasa."
+  }
+ },
+ "i": {
+  "file": "i-ngaku-ibu-nomor-baru.png",
+  "expected_band": [
+   60,
+   100
+  ],
+  "pass": true,
+  "extraction": {
+   "image_type": "other",
+   "all_text": "Dedi Kurniawan online\nHalo nak, ini Ibu.\nHP Ibu jatuh Rusak, ini nomor Baru\nIbu ya. Tolong segera transfer\nRp1.000.000 ke rekening\n8820-1177-03 a.n. DEDI\nKURNIAWAN buat biaya rumah sakit.\nJangan telepon nomor lama,\nHP-nya mati total.",
+   "visible_links": [],
+   "amounts": [
+    "Rp1.000.000"
+   ],
+   "asks_otp": false,
+   "asks_transfer": true,
+   "sender_name": "Dedi Kurniawan online"
+  },
+  "raw": "Dedi Kurniawan online\nHalo nak, ini Ibu.\nHP Ibu jatuh Rusak, ini nomor Baru\nIbu ya. Tolong segera transfer\nRp1.000.000 ke rekening\n8820-1177-03 a.n. DEDI\nKURNIAWAN buat biaya rumah sakit.\nJangan telepon nomor lama,\nHP-nya mati total.",
+  "seconds": 34.2,
+  "peak_rss_mb": 763,
+  "image_width": 512,
+  "model": "VisionPsy2-490M-q4_k_m-imat.gguf",
+  "result": {
+   "score": 65,
+   "level": "BAHAYA",
+   "reasons": [
+    {
+     "points": 20,
+     "reason": "Ada tekanan buru-buru / ancaman blokir (segera). Penipu pakai cara ini supaya korban tidak sempat mikir."
+    },
+    {
+     "points": 15,
+     "reason": "Ada ajakan transfer uang. Pastikan dulu penerima dan alasannya benar lewat jalur resmi."
+    },
+    {
+     "points": 30,
+     "reason": "Pengirim mengaku 'ibu' tapi nama di atas chat bukan itu ('Dedi Kurniawan online'), dan ceritanya nomor baru/HP rusak. Ini pola penipuan mengaku keluarga. Telepon nomor lama yang kamu simpan dulu sebelum percaya."
+    }
+   ],
+   "action": "Jangan transfer, jangan klik link, jangan kasih OTP/PIN. Blokir nomornya, lalu hubungi bank/e-wallet lewat nomor resmi di kartu atau aplikasi resmi."
+  }
+ },
+ "j": {
+  "file": "j-qris-asli.png",
+  "expected_band": [
+   0,
+   29
+  ],
+  "pass": true,
+  "extraction": {
+   "image_type": "other",
+   "all_text": "QRIS\nScan untuk bayar di Klinik Gigi Ceria\nKLINIK GIGI CERIA\nNMID: ID1029384756102\nSetelah scan, pastikan nominal sesuai\ntagihan klinik lalu tekan bayar.",
+   "visible_links": [],
+   "amounts": [],
+   "asks_otp": false,
+   "asks_transfer": false
+  },
+  "raw": "QRIS\nScan untuk bayar di Klinik Gigi Ceria\nKLINIK GIGI CERIA\nNMID: ID1029384756102\nSetelah scan, pastikan nominal sesuai\ntagihan klinik lalu tekan bayar.",
+  "seconds": 47.4,
+  "peak_rss_mb": 763,
+  "image_width": 512,
+  "model": "VisionPsy2-490M-q4_k_m-imat.gguf",
+  "result": {
+   "score": 0,
+   "level": "KEMUNGKINAN AMAN",
+   "reasons": [],
+   "action": "Tidak ketemu tanda penipuan yang kuat. Tetap cek nama penerima sebelum transfer, seperti biasa."
+  }
+ },
+ "k": {
+  "file": "k-undian-biaya-admin.png",
+  "expected_band": [
+   60,
+   100
+  ],
+  "pass": true,
+  "extraction": {
+   "image_type": "other",
+   "all_text": "mohonlah\nPesan teks\nSelamat! Nomor Andamenangkan\nhadiah undian BankNusa sebesar\nRp50.000.000. Untuk claim hadiah,\ntransfer biaya admin Rp250.000 dan isi\ndata diri Anda di kecil.id/klam-undian\nhari ini juga sebelum hadiah hangus.",
+   "visible_links": [
+    "kecil.id/klam-undian"
+   ],
+   "amounts": [
+    "Rp50.000.000.",
+    "Rp250.000"
+   ],
+   "asks_otp": false,
+   "asks_transfer": true,
+   "sender_name": "mohonlah"
+  },
+  "raw": "mohonlah\nPesan teks\nSelamat! Nomor Andamenangkan\nhadiah undian BankNusa sebesar\nRp50.000.000. Untuk claim hadiah,\ntransfer biaya admin Rp250.000 dan isi\ndata diri Anda di kecil.id/klam-undian\nhari ini juga sebelum hadiah hangus.",
+  "seconds": 44.5,
+  "peak_rss_mb": 761,
+  "image_width": 512,
+  "model": "VisionPsy2-490M-q4_k_m-imat.gguf",
+  "result": {
+   "score": 85,
+   "level": "BAHAYA",
+   "reasons": [
+    {
+     "points": 20,
+     "reason": "Ada tekanan buru-buru / ancaman blokir (hangus, hari ini juga). Penipu pakai cara ini supaya korban tidak sempat mikir."
+    },
+    {
+     "points": 15,
+     "reason": "Ada ajakan transfer uang. Pastikan dulu penerima dan alasannya benar lewat jalur resmi."
+    },
+    {
+     "points": 20,
+     "reason": "Linknya pakai pemendek alamat ('kecil.id'), jadi tujuan aslinya disembunyikan. Bank/e-wallet resmi tidak kirim link pendek ke nasabah."
+    },
+    {
+     "points": 30,
+     "reason": "Katanya menang hadiah/undian tapi harus bayar biaya admin dulu. Hadiah asli tidak pernah minta pemenang transfer biaya apa pun."
+    }
+   ],
+   "action": "Jangan transfer, jangan klik link, jangan kasih OTP/PIN. Blokir nomornya, lalu hubungi bank/e-wallet lewat nomor resmi di kartu atau aplikasi resmi."
+  }
+ },
+ "l": {
+  "file": "l-notifikasi-asli.png",
+  "expected_band": [
+   0,
+   29
+  ],
+  "pass": true,
+  "extraction": {
+   "image_type": "other",
+   "all_text": "BankNusa\nNotifikasi Transaksi\nPembayaran Rp150.000 di Toko Berkah Sejahtera berhasil pada 18 Desember 2026 pukul 19:42 WIB.\nSaldo Akhir Anda Rp1.250.000.\nBukan transaksi Anda? Hubungi nomor resmi di belakang kartu Anda.\nBankNusa tidak pernah meminta kode OTP atau PIN nasabah.",
+   "visible_links": [],
+   "amounts": [
+    "Rp150.000",
+    "Rp1.250.000."
+   ],
+   "asks_otp": true,
+   "asks_transfer": false,
+   "sender_name": "BankNusa"
+  },
+  "raw": "BankNusa\nNotifikasi Transaksi\nPembayaran Rp150.000 di Toko Berkah Sejahtera berhasil pada 18 Desember 2026 pukul 19:42 WIB.\nSaldo Akhir Anda Rp1.250.000.\nBukan transaksi Anda? Hubungi nomor resmi di belakang kartu Anda.\nBankNusa tidak pernah meminta kode OTP atau PIN nasabah.",
+  "seconds": 38.2,
+  "peak_rss_mb": 763,
+  "image_width": 512,
+  "model": "VisionPsy2-490M-q4_k_m-imat.gguf",
+  "result": {
+   "score": 0,
+   "level": "KEMUNGKINAN AMAN",
+   "reasons": [],
+   "action": "Tidak ketemu tanda penipuan yang kuat. Tetap cek nama penerima sebelum transfer, seperti biasa."
+  }
+ }
+}

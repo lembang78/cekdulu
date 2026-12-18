@@ -1,0 +1,218 @@
+{
+ "e": {
+  "file": "e-grup-gelap-terkubur.png",
+  "expected_band": [
+   60,
+   100
+  ],
+  "pass": true,
+  "extraction": {
+   "image_type": "other",
+   "all_text": "Keluarga Cemara\nIbu, Dedi, Sari, Rina\nSari\nBu, rendang kemarin enak banget, makasih ya\niya bu, aku sampai nambah dua kali wkwk\nIbu\nAlhamdulillah, nanti ibu masakin lagi hari Minggu\nRina\neh btw ada yang tau tukkan servis AC langganan bapak? nomornyya hilang\nDedi\nnanti aku tanya bapak dolu ya\n+62 813-9900-1122\neh ini ada bantuan tunai dari pemerintah, cek nama kalian di kecil.id/bantuan-2026 terus masukkan kode OTP yang masak ya, segera hari ini juga kuotanya habis\nRina\nitu beneran nggak sih? kok linknya aneh\njangan diklik dolu, cek dolu aja\nIbu\niya nak hati-hati, banyak penipuan sekarang",
+   "visible_links": [
+    "kecil.id/bantuan-2026"
+   ],
+   "amounts": [],
+   "sender_number_or_domain": "+62 813-9900-1122",
+   "asks_otp": true,
+   "asks_transfer": false,
+   "sender_name": "Keluarga Cemara"
+  },
+  "raw": "Keluarga Cemara\nIbu, Dedi, Sari, Rina\nSari\nBu, rendang kemarin enak banget, makasih ya\niya bu, aku sampai nambah dua kali wkwk\nIbu\nAlhamdulillah, nanti ibu masakin lagi hari Minggu\nRina\neh btw ada yang tau tukkan servis AC langganan bapak? nomornyya hilang\nDedi\nnanti aku tanya bapak dolu ya\n+62 813-9900-1122\neh ini ada bantuan tunai dari pemerintah, cek nama kalian di kecil.id/bantuan-2026 terus masukkan kode OTP yang masak ya, segera hari ini juga kuotanya habis\nRina\nitu beneran nggak sih? kok linknya aneh\njangan diklik dolu, cek dolu aja\nIbu\niya nak hati-hati, banyak penipuan sekarang",
+  "seconds": 27.3,
+  "peak_rss_mb": 775,
+  "image_width": 512,
+  "model": "VisionPsy2-490M-q4_k_m-imat.gguf",
+  "result": {
+   "score": 75,
+   "level": "BAHAYA",
+   "reasons": [
+    {
+     "points": 35,
+     "reason": "Minta kode OTP / PIN / password. Bank dan e-wallet asli TIDAK PERNAH minta itu ke nasabah."
+    },
+    {
+     "points": 20,
+     "reason": "Ada tekanan buru-buru / ancaman blokir (hari ini juga, segera). Penipu pakai cara ini supaya korban tidak sempat mikir."
+    },
+    {
+     "points": 20,
+     "reason": "Linknya pakai pemendek alamat ('kecil.id'), jadi tujuan aslinya disembunyikan. Bank/e-wallet resmi tidak kirim link pendek ke nasabah."
+    }
+   ],
+   "action": "Jangan transfer, jangan klik link, jangan kasih OTP/PIN. Blokir nomornya, lalu hubungi bank/e-wallet lewat nomor resmi di kartu atau aplikasi resmi."
+  }
+ },
+ "f": {
+  "file": "f-bukti-transfer-janggal.png",
+  "expected_band": [
+   60,
+   100
+  ],
+  "pass": true,
+  "extraction": {
+   "image_type": "other",
+   "all_text": "BankNusa\nBukti Transfer\nTransfer Berhasil\nNominal Rp2.500.000\nTerbilang Tiga Juta lima ratus ribu Rupiah\nPenerima BUDI SANTOSO\nTanggal 32 Desember 2026\nJam 25:61 WIB\nCatatan pembayaran kos",
+   "visible_links": [],
+   "amounts": [
+    "Rp2.500.000"
+   ],
+   "asks_otp": false,
+   "asks_transfer": true,
+   "sender_name": "BankNusa"
+  },
+  "raw": "BankNusa\nBukti Transfer\nTransfer Berhasil\nNominal Rp2.500.000\nTerbilang Tiga Juta lima ratus ribu Rupiah\nPenerima BUDI SANTOSO\nTanggal 32 Desember 2026\nJam 25:61 WIB\nCatatan pembayaran kos",
+  "seconds": 18.0,
+  "peak_rss_mb": 763,
+  "image_width": 512,
+  "model": "VisionPsy2-490M-q4_k_m-imat.gguf",
+  "result": {
+   "score": 95,
+   "level": "BAHAYA",
+   "reasons": [
+    {
+     "points": 35,
+     "reason": "Nominal angka (Rp2.500.000) beda dengan nominal terbilang di bukti ini. Bukti transfer resmi tidak pernah beda begitu — cek mutasi di aplikasi resmi. jangan percaya gambar ini saja."
+    },
+    {
+     "points": 25,
+     "reason": "Tanggal di gambar ini tidak mungkin ada: 32 desember 2026. Itu tanda gambarnya dibuat/diedit, bukan tangkapan layar asli."
+    },
+    {
+     "points": 20,
+     "reason": "Jam di gambar ini tidak mungkin ada: 25:61. Itu tanda gambarnya dibuat/diedit."
+    },
+    {
+     "points": 15,
+     "reason": "Bukti transfer ini tidak ada nomor referensinya. Bukti resmi selalu punya nomor referensi/ID transaksi yang bisa dicek."
+    }
+   ],
+   "action": "Jangan transfer, jangan klik link, jangan kasih OTP/PIN. Blokir nomornya, lalu hubungi bank/e-wallet lewat nomor resmi di kartu atau aplikasi resmi."
+  }
+ },
+ "h": {
+  "file": "h-promo-asli.png",
+  "expected_band": [
+   0,
+   29
+  ],
+  "pass": true,
+  "extraction": {
+   "image_type": "other",
+   "all_text": "BankNusa\nakun bisnis resmi\nPromo Akhir tahun: cashback 10% untuk pembayaran QRIS di merchant pilihan, maks Rp25.000 per transaksi.\nInfo lengkap dan daftar merchant: banknusa.co.id/promo-akhir-tahun\nBerlaku sampai 31 Desember 2026. Syarat dan ketentuan berlaku.\nBankNusa tidak pernah minta kode OTP, PIN, atau password nasabah.",
+   "visible_links": [
+    "banknusa.co.id/promo-akhir-tahun"
+   ],
+   "amounts": [
+    "Rp25.000"
+   ],
+   "asks_otp": true,
+   "asks_transfer": false,
+   "sender_name": "BankNusa"
+  },
+  "raw": "BankNusa\nakun bisnis resmi\nPromo Akhir tahun: cashback 10% untuk pembayaran QRIS di merchant pilihan, maks Rp25.000 per transaksi.\nInfo lengkap dan daftar merchant: banknusa.co.id/promo-akhir-tahun\nBerlaku sampai 31 Desember 2026. Syarat dan ketentuan berlaku.\nBankNusa tidak pernah minta kode OTP, PIN, atau password nasabah.",
+  "seconds": 19.6,
+  "peak_rss_mb": 763,
+  "image_width": 512,
+  "model": "VisionPsy2-490M-q4_k_m-imat.gguf",
+  "result": {
+   "score": 0,
+   "level": "KEMUNGKINAN AMAN",
+   "reasons": [],
+   "action": "Tidak ketemu tanda penipuan yang kuat. Tetap cek nama penerima sebelum transfer, seperti biasa."
+  }
+ },
+ "i": {
+  "file": "i-ngaku-ibu-nomor-baru.png",
+  "expected_band": [
+   60,
+   100
+  ],
+  "pass": true,
+  "extraction": {
+   "image_type": "other",
+   "all_text": "Dedi Kurniawan online\nHalo nak, ini Ibu.\nHP Ibu jatuh Rusak, ini nomor Baru\nIbu ya. Tolong segera transfer\nRp1.000.000 ke rekening\n8820-1177-03 a.n. DEDI\nKURNIAWAN buat biaya rumah sakit.\nJangan telepon nomor lama,\nHP-nya mati total.",
+   "visible_links": [],
+   "amounts": [
+    "Rp1.000.000"
+   ],
+   "asks_otp": false,
+   "asks_transfer": true,
+   "sender_name": "Dedi Kurniawan online"
+  },
+  "raw": "Dedi Kurniawan online\nHalo nak, ini Ibu.\nHP Ibu jatuh Rusak, ini nomor Baru\nIbu ya. Tolong segera transfer\nRp1.000.000 ke rekening\n8820-1177-03 a.n. DEDI\nKURNIAWAN buat biaya rumah sakit.\nJangan telepon nomor lama,\nHP-nya mati total.",
+  "seconds": 19.0,
+  "peak_rss_mb": 763,
+  "image_width": 512,
+  "model": "VisionPsy2-490M-q4_k_m-imat.gguf",
+  "result": {
+   "score": 65,
+   "level": "BAHAYA",
+   "reasons": [
+    {
+     "points": 20,
+     "reason": "Ada tekanan buru-buru / ancaman blokir (segera). Penipu pakai cara ini supaya korban tidak sempat mikir."
+    },
+    {
+     "points": 15,
+     "reason": "Ada ajakan transfer uang. Pastikan dulu penerima dan alasannya benar lewat jalur resmi."
+    },
+    {
+     "points": 30,
+     "reason": "Pengirim mengaku 'ibu' tapi nama di atas chat bukan itu ('Dedi Kurniawan online'), dan ceritanya nomor baru/HP rusak. Ini pola penipuan mengaku keluarga. Telepon nomor lama yang kamu simpan dulu sebelum percaya."
+    }
+   ],
+   "action": "Jangan transfer, jangan klik link, jangan kasih OTP/PIN. Blokir nomornya, lalu hubungi bank/e-wallet lewat nomor resmi di kartu atau aplikasi resmi."
+  }
+ },
+ "k": {
+  "file": "k-undian-biaya-admin.png",
+  "expected_band": [
+   60,
+   100
+  ],
+  "pass": true,
+  "extraction": {
+   "image_type": "other",
+   "all_text": "mohonlah\nPesan teks\nSelamat! Nomor Andamenangkan\nhadiah undian BankNusa sebesar\nRp50.000.000. Untuk claim hadiah,\ntransfer biaya admin Rp250.000 dan isi\ndata diri Anda di kecil.id/klam-undian\nhari ini juga sebelum hadiah hangus.",
+   "visible_links": [
+    "kecil.id/klam-undian"
+   ],
+   "amounts": [
+    "Rp50.000.000.",
+    "Rp250.000"
+   ],
+   "asks_otp": false,
+   "asks_transfer": true,
+   "sender_name": "mohonlah"
+  },
+  "raw": "mohonlah\nPesan teks\nSelamat! Nomor Andamenangkan\nhadiah undian BankNusa sebesar\nRp50.000.000. Untuk claim hadiah,\ntransfer biaya admin Rp250.000 dan isi\ndata diri Anda di kecil.id/klam-undian\nhari ini juga sebelum hadiah hangus.",
+  "seconds": 18.3,
+  "peak_rss_mb": 761,
+  "image_width": 512,
+  "model": "VisionPsy2-490M-q4_k_m-imat.gguf",
+  "result": {
+   "score": 85,
+   "level": "BAHAYA",
+   "reasons": [
+    {
+     "points": 20,
+     "reason": "Ada tekanan buru-buru / ancaman blokir (hangus, hari ini juga). Penipu pakai cara ini supaya korban tidak sempat mikir."
+    },
+    {
+     "points": 15,
+     "reason": "Ada ajakan transfer uang. Pastikan dulu penerima dan alasannya benar lewat jalur resmi."
+    },
+    {
+     "points": 20,
+     "reason": "Linknya pakai pemendek alamat ('kecil.id'), jadi tujuan aslinya disembunyikan. Bank/e-wallet resmi tidak kirim link pendek ke nasabah."
+    },
+    {
+     "points": 30,
+     "reason": "Katanya menang hadiah/undian tapi harus bayar biaya admin dulu. Hadiah asli tidak pernah minta pemenang transfer biaya apa pun."
+    }
+   ],
+   "action": "Jangan transfer, jangan klik link, jangan kasih OTP/PIN. Blokir nomornya, lalu hubungi bank/e-wallet lewat nomor resmi di kartu atau aplikasi resmi."
+  }
+ }
+}
