@@ -1,7 +1,8 @@
 # CekDulu demo video plan (≤2 min, target ~90s)
 
-Status: RENDERED 19 Dec 2026 — demo/cekdulu-demo.mp4, 90.0s, 1280x720,
-rendered by demo/make_video.py. Upload to YouTube is Roby's January step. Real UI + real case images + real scores from
+Status: RENDERED 19 Dec 2026 — demo/cekdulu-demo-v2.mp4, 90.0s, 1280x720,
+English voiceover (demo/VO-SCRIPT.md) + burned captions; v1 had no audio.
+Rendered by demo/make_video.py. Upload to YouTube is Roby's January step. Real UI + real case images + real scores from
 results JSON; inference waits sped up, stated on screen. English
 captions burned in, Indonesian UI visible. No warung/becak imagery.
 
